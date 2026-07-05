@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Criar conta — Forja Moto</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Work+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="logo">FORJA <span>MOTO</span></a>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="produtos.html">Motos</a></li>
+        <li><a href="busca.html">Busca</a></li>
+        <li><a href="quem-somos.html">Quem somos</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <a href="cadastro.html" class="btn btn-outline">Entrar</a>
+      <a href="pedidos.html" class="icon-btn" aria-label="Meus pedidos">🧾<span class="badge">3</span></a>
+    </div>
+  </div>
+</header>
+
+<div class="page-head">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Início</a> / Cadastro</div>
+    <h1>Criar minha conta</h1>
+  </div>
+</div>
+
+<section class="section section-sand">
+  <div class="container" style="max-width:640px; margin-inline:auto;">
+    <form class="form-card">
+      <p style="color:var(--steel); margin-bottom:1.75rem;">Lorem ipsum dolor sit amet consectetur adipiscing elit. Crie sua conta pra acompanhar pedidos e receber promoções em primeira mão.</p>
+
+      <div class="field-row">
+        <div class="field">
+          <label for="nome-c">Nome</label>
+          <input type="text" id="nome-c" placeholder="Seu nome" required>
+        </div>
+        <div class="field">
+          <label for="sobrenome-c">Sobrenome</label>
+          <input type="text" id="sobrenome-c" placeholder="Seu sobrenome" required>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="email-c">E-mail</label>
+        <input type="email" id="email-c" placeholder="voce@email.com" required>
+      </div>
+
+      <div class="field">
+        <label for="cpf-c">CPF</label>
+        <input type="text" id="cpf-c" placeholder="000.000.000-00" required>
+      </div>
+
+      <div class="field-row">
+        <div class="field">
+          <label for="senha-c">Senha</label>
+          <input type="password" id="senha-c" placeholder="Crie uma senha" required>
+        </div>
+        <div class="field">
+          <label for="senha2-c">Confirmar senha</label>
+          <input type="password" id="senha2-c" placeholder="Repita a senha" required>
+        </div>
+      </div>
+
+      <div class="checkbox-row" style="margin-bottom:.75rem;">
+        <input type="checkbox" id="newsletter-c">
+        <label for="newsletter-c">Quero receber promoções por e-mail</label>
+      </div>
+      <div class="checkbox-row" style="margin-bottom:1.75rem;">
+        <input type="checkbox" id="termos-c" required>
+        <label for="termos-c">Li e aceito os termos de uso</label>
+      </div>
+
+      <button type="submit" class="btn btn-primary btn-block">Criar conta</button>
+
+      <p style="text-align:center; margin-top:1.25rem; font-size:.9rem; color:var(--steel);">
+        Já tem conta? <a href="cadastro.html" style="color:var(--rust); font-weight:600;">Entrar</a>
+      </p>
+    </form>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a href="index.html" class="logo">FORJA <span>MOTO</span></a>
+        <p style="margin-top:1rem; color:var(--steel); font-size:.9rem;">Lorem ipsum dolor sit amet consectetur adipiscing elit.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="produtos.html">Catálogo</a></li>
+          <li><a href="busca.html">Busca</a></li>
+          <li><a href="quem-somos.html">Quem somos</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Minha conta</h4>
+        <ul>
+          <li><a href="cadastro.html">Criar conta</a></li>
+          <li><a href="pedidos.html">Meus pedidos</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contato</h4>
+        <ul>
+          <li>contato@forjamoto.com.br</li>
+          <li>(31) 4002-8922</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Forja Moto. Projeto escolar.</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" aria-label="Voltar ao topo" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+</body>
+</html>

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Busca — Forja Moto</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Work+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="logo">FORJA <span>MOTO</span></a>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="produtos.html">Motos</a></li>
+        <li><a href="busca.html" class="active">Busca</a></li>
+        <li><a href="quem-somos.html">Quem somos</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <a href="cadastro.html" class="btn btn-outline">Entrar</a>
+      <a href="pedidos.html" class="icon-btn" aria-label="Meus pedidos">🧾<span class="badge">3</span></a>
+    </div>
+  </div>
+</header>
+
+<div class="page-head">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Início</a> / Busca</div>
+    <h1>Resultados da busca</h1>
+  </div>
+</div>
+
+<section class="section section-sand">
+  <div class="container">
+
+    <div class="search-bar">
+      <input type="search" placeholder="Buscar por marca, modelo ou categoria...">
+      <div class="filters">
+        <select><option>Categoria</option><option>Street</option><option>Trilha</option><option>Custom</option><option>Scooter</option></select>
+        <select><option>Cilindrada</option><option>até 160cc</option><option>160-300cc</option><option>300-750cc</option><option>750cc+</option></select>
+        <select><option>Preço</option><option>até R$ 15.000</option><option>R$ 15.000 - 30.000</option><option>acima de R$ 30.000</option></select>
+      </div>
+      <button class="btn btn-primary">Buscar</button>
+    </div>
+
+    <div class="results-meta">
+      <span>Exibindo <strong>6</strong> resultados para "<em>adventure</em>"</span>
+      <span>Ordenar por: relevância</span>
+    </div>
+
+    <div class="grid-3 catalog-grid">
+      <a href="produto.html" class="product-card">
+        <div class="product-thumb"><span class="stock-tag">Em estoque</span>
+          <svg viewBox="0 0 200 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="42" cy="72" r="22" fill="none" stroke="#ede4d2" stroke-width="4"/><circle cx="152" cy="72" r="22" fill="none" stroke="#ede4d2" stroke-width="4"/><circle cx="42" cy="72" r="4" fill="#c1440e"/><circle cx="152" cy="72" r="4" fill="#c1440e"/><path d="M42 72 L80 40 L110 40 L100 55" fill="none" stroke="#ede4d2" stroke-width="4" stroke-linecap="round"/><path d="M100 55 L152 72" fill="none" stroke="#ede4d2" stroke-width="4" stroke-linecap="round"/><path d="M80 40 L70 25" fill="none" stroke="#c1440e" stroke-width="4" stroke-linecap="round"/><rect x="90" y="34" width="30" height="10" rx="3" fill="#c1440e"/><path d="M110 40 L120 60 L152 65" fill="none" stroke="#ede4d2" stroke-width="4" stroke-linecap="round"/></svg>
+        </div>
+        <div class="product-body">
+          <span class="cat">Trilha</span>
+          <h3>Trail 300 Adventure</h3>
+          <div class="product-footer"><span class="price">R$ 24.990</span></div>
+        </div>
+      </a>
+      <a href="produto.html" class="product-card">
+        <div class="product-thumb"><span class="stock-tag">Em estoque</span>
+          <svg viewBox="0 0 200 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="42" cy="72" r="22" fill="none" stroke="#ede4d2" stroke-width="4"/><circle cx="152" cy="72" r="22" fill="none" stroke="#ede4d2" stroke-width="4"/><circle cx="42" cy="72" r="4" fill="#c1440e"/><circle cx="152" cy="72" r="4" fill="#c1440e"/><path d="M42 72 L80 40 L110 40 L100 55" fill="none" stroke="#ede4d2" stroke-width="4" stroke-linecap="round"/><path d="M100 55 L152 72" fill="none" stroke="#ede4d2" stroke-width="4" stroke-linecap="round"/><path d="M80 40 L70 25" fill="none" stroke="#c1440e" stroke-width="4" stroke-linecap="round"/><rect x="90" y="34" width="30" height="10" rx="3" fill="#c1440e"/><path d="M110 40 L120 60 L152 65" fill="none" stroke="#ede4d2" stroke-width="4" stroke-linecap="round"/></svg>
+        </div>
+        <div class="product-body">
+          <span class="cat">Trilha</span>
+          <h3>Adventure Cross 250</h3>
+          <div class="product-footer"><span class="price">R$ 19.990</span></div>
+        </div>
+      </a>
+      <a href="produto.html" class="product-card">
+        <div class="product-thumb"><span class="stock-tag">Últimas</span>
+          <svg viewBox="0 0 200 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="42" cy="72" r="22" fill="none" stroke="#ede4d2" stroke-width="4"/><circle cx="152" cy="72" r="22" fill="none" stroke="#ede4d2" stroke-width="4"/><circle cx="42" cy="72" r="4" fill="#c1440e"/><circle cx="152" cy="72" r="4" fill="#c1440e"/><path d="M42 72 L80 40 L110 40 L100 55" fill="none" stroke="#ede4d2" stroke-width="4" stroke-linecap="round"/><path d="M100 55 L152 72" fill="none" stroke="#ede4d2" stroke-width="4" stroke-linecap="round"/><path d="M80 40 L70 25" fill="none" stroke="#c1440e" stroke-width="4" stroke-linecap="round"/><rect x="90" y="34" width="30" height="10" rx="3" fill="#c1440e"/><path d="M110 40 L120 60 L152 65" fill="none" stroke="#ede4d2" stroke-width="4" stroke-linecap="round"/></svg>
+        </div>
+        <div class="product-body">
+          <span class="cat">Trilha</span>
+          <h3>Rugged Explorer 450</h3>
+          <div class="product-footer"><span class="price">R$ 32.500</span></div>
+        </div>
+      </a>
+      <a href="produto.html" class="product-card">
+        <div class="product-thumb"><span class="stock-tag">Em estoque</span>
+          <svg viewBox="0 0 200 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="42" cy="72" r="22" fill="none" stroke="#ede4d2" stroke-width="4"/><circle cx="152" cy="72" r="22" fill="none" stroke="#ede4d2" stroke-width="4"/><circle cx="42" cy="72" r="4" fill="#c1440e"/><circle cx="152" cy="72" r="4" fill="#c1440e"/><path d="M42 72 L80 40 L110 40 L100 55" fill="none" stroke="#ede4d2" stroke-width="4" stroke-linecap="round"/><path d="M100 55 L152 72" fill="none" stroke="#ede4d2" stroke-width="4" stroke-linecap="round"/><path d="M80 40 L70 25" fill="none" stroke="#c1440e" stroke-width="4" stroke-linecap="round"/><rect x="90" y="34" width="30" height="10" rx="3" fill="#c1440e"/><path d="M110 40 L120 60 L152 65" fill="none" stroke="#ede4d2" stroke-width="4" stroke-linecap="round"/></svg>
+        </div>
+        <div class="product-body">
+          <span class="cat">Street</span>
+          <h3>Street Adventure 190</h3>
+          <div class="product-footer"><span class="price">R$ 16.900</span></div>
+        </div>
+      </a>
+      <a href="produto.html" class="product-card">
+        <div class="product-thumb"><span class="stock-tag">Em estoque</span>
+          <svg viewBox="0 0 200 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="42" cy="72" r="22" fill="none" stroke="#ede4d2" stroke-width="4"/><circle cx="152" cy="72" r="22" fill="none" stroke="#ede4d2" stroke-width="4"/><circle cx="42" cy="72" r="4" fill="#c1440e"/><circle cx="152" cy="72" r="4" fill="#c1440e"/><path d="M42 72 L80 40 L110 40 L100 55" fill="none" stroke="#ede4d2" stroke-width="4" stroke-linecap="round"/><path d="M100 55 L152 72" fill="none" stroke="#ede4d2" stroke-width="4" stroke-linecap="round"/><path d="M80 40 L70 25" fill="none" stroke="#c1440e" stroke-width="4" stroke-linecap="round"/><rect x="90" y="34" width="30" height="10" rx="3" fill="#c1440e"/><path d="M110 40 L120 60 L152 65" fill="none" stroke="#ede4d2" stroke-width="4" stroke-linecap="round"/></svg>
+        </div>
+        <div class="product-body">
+          <span class="cat">Custom</span>
+          <h3>Overland Custom 500</h3>
+          <div class="product-footer"><span class="price">R$ 28.300</span></div>
+        </div>
+      </a>
+      <a href="produto.html" class="product-card">
+        <div class="product-thumb"><span class="stock-tag">Pré-venda</span>
+          <svg viewBox="0 0 200 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="42" cy="72" r="22" fill="none" stroke="#ede4d2" stroke-width="4"/><circle cx="152" cy="72" r="22" fill="none" stroke="#ede4d2" stroke-width="4"/><circle cx="42" cy="72" r="4" fill="#c1440e"/><circle cx="152" cy="72" r="4" fill="#c1440e"/><path d="M42 72 L80 40 L110 40 L100 55" fill="none" stroke="#ede4d2" stroke-width="4" stroke-linecap="round"/><path d="M100 55 L152 72" fill="none" stroke="#ede4d2" stroke-width="4" stroke-linecap="round"/><path d="M80 40 L70 25" fill="none" stroke="#c1440e" stroke-width="4" stroke-linecap="round"/><rect x="90" y="34" width="30" height="10" rx="3" fill="#c1440e"/><path d="M110 40 L120 60 L152 65" fill="none" stroke="#ede4d2" stroke-width="4" stroke-linecap="round"/></svg>
+        </div>
+        <div class="product-body">
+          <span class="cat">Trilha</span>
+          <h3>Adventure Xtreme 700</h3>
+          <div class="product-footer"><span class="price">R$ 44.990</span></div>
+        </div>
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a href="index.html" class="logo">FORJA <span>MOTO</span></a>
+        <p style="margin-top:1rem; color:var(--steel); font-size:.9rem;">Lorem ipsum dolor sit amet consectetur adipiscing elit.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="produtos.html">Catálogo</a></li>
+          <li><a href="busca.html">Busca</a></li>
+          <li><a href="quem-somos.html">Quem somos</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Minha conta</h4>
+        <ul>
+          <li><a href="cadastro.html">Criar conta</a></li>
+          <li><a href="pedidos.html">Meus pedidos</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contato</h4>
+        <ul>
+          <li>contato@forjamoto.com.br</li>
+          <li>(31) 4002-8922</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Forja Moto. Projeto escolar.</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" aria-label="Voltar ao topo" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+</body>
+</html>

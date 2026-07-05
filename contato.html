@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contato — Forja Moto</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Work+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="logo">FORJA <span>MOTO</span></a>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="produtos.html">Motos</a></li>
+        <li><a href="busca.html">Busca</a></li>
+        <li><a href="quem-somos.html">Quem somos</a></li>
+        <li><a href="contato.html" class="active">Contato</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <a href="cadastro.html" class="btn btn-outline">Entrar</a>
+      <a href="pedidos.html" class="icon-btn" aria-label="Meus pedidos">🧾<span class="badge">3</span></a>
+    </div>
+  </div>
+</header>
+
+<div class="page-head">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Início</a> / Contato</div>
+    <h1>Fale com a gente</h1>
+  </div>
+</div>
+
+<section class="section section-sand">
+  <div class="container grid-2">
+
+    <form class="form-card">
+      <h2 style="margin-bottom:1.5rem; font-size:1.3rem;">Envie sua mensagem</h2>
+
+      <div class="field-row">
+        <div class="field">
+          <label for="nome">Nome completo</label>
+          <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+        </div>
+        <div class="field">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" placeholder="voce@email.com" required>
+        </div>
+      </div>
+
+      <div class="field-row">
+        <div class="field">
+          <label for="telefone">Telefone</label>
+          <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000">
+        </div>
+        <div class="field">
+          <label for="assunto">Assunto</label>
+          <select id="assunto" name="assunto">
+            <option>Dúvida sobre um modelo</option>
+            <option>Financiamento</option>
+            <option>Pós-venda / assistência</option>
+            <option>Outro</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="mensagem">Mensagem</label>
+        <textarea id="mensagem" name="mensagem" rows="5" placeholder="Conte o que você precisa..." required></textarea>
+      </div>
+
+      <div class="checkbox-row" style="margin-bottom:1.5rem;">
+        <input type="checkbox" id="termos" required>
+        <label for="termos">Concordo com a política de privacidade</label>
+      </div>
+
+      <button type="submit" class="btn btn-primary btn-block">Enviar mensagem</button>
+    </form>
+
+    <div>
+      <h2 style="font-size:1.3rem; margin-bottom:1rem;">Outros canais</h2>
+      <p style="color:var(--steel); margin-bottom:2rem;">Prefere falar direto? Temos várias formas de você entrar em contato conosco. Resposta rápida garantida!</p>
+
+      <div class="values-grid" style="grid-template-columns:1fr; margin-top:0;">
+        <div class="value-card">
+          <h4>Telefone</h4>
+          <p>(31) 4002-8922</p>
+        </div>
+        <div class="value-card">
+          <h4>E-mail</h4>
+          <p>contato@forjamoto.com.br</p>
+        </div>
+        <div class="value-card">
+          <h4>Loja física</h4>
+          <p>Av. das Estradas, 1200 — Belo Horizonte, MG</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a href="index.html" class="logo">FORJA <span>MOTO</span></a>
+        <p style="margin-top:1rem; color:var(--steel); font-size:.9rem;">Somos apaixonados por motos e queremos compartilhar essa paixão com você. Qualidade, desempenho e estilo em cada modelo.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="produtos.html">Catálogo</a></li>
+          <li><a href="busca.html">Busca</a></li>
+          <li><a href="quem-somos.html">Quem somos</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Minha conta</h4>
+        <ul>
+          <li><a href="cadastro.html">Criar conta</a></li>
+          <li><a href="pedidos.html">Meus pedidos</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contato</h4>
+        <ul>
+          <li>contato@forjamoto.com.br</li>
+          <li>(31) 4002-8922</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Forja Moto. Todos os direitos reservados.</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" aria-label="Voltar ao topo" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+</body>
+</html>

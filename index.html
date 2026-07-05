@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Forja Moto — Motos feitas para estrada</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Work+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="logo">FORJA <span>MOTO</span></a>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html" class="active">Início</a></li>
+        <li><a href="produtos.html">Motos</a></li>
+        <li><a href="busca.html">Busca</a></li>
+        <li><a href="quem-somos.html">Quem somos</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <a href="cadastro.html" class="btn btn-outline">Entrar</a>
+      <a href="pedidos.html" class="icon-btn" aria-label="Meus pedidos">🧾<span class="badge">3</span></a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <span class="eyebrow">Coleção 2026 · Estoque nacional</span>
+    <h1>Feita pra <em>estrada</em>.<br>Feita pra você.</h1>
+    <p>Motos de trilha, street e custom prontas pra sair de fábrica direto pro asfalto — ou pra fora dele. Qualidade, desempenho e estilo em cada modelo.</p>
+    <div class="hero-actions">
+      <a href="produtos.html" class="btn btn-primary">Ver catálogo</a>
+      <a href="quem-somos.html" class="btn btn-outline">Nossa história</a>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <img src="images/hero.webp" alt="Motocicleta em ação na estrada" class="hero-image">
+    <span class="hero-tag">LANÇAMENTO · 2026</span>
+  </div>
+</section>
+
+<div class="speed-stripe"></div>
+
+<section class="section section-sand">
+  <div class="container">
+    <div class="section-head">
+      <h2>Promoções da semana</h2>
+      <span class="num">01 / 03</span>
+    </div>
+    <div class="grid-3">
+      <div class="promo-card" data-tag="-15%">
+        <h3>Trail 300 Adventure</h3>
+        <p>Suspensão longa e tanque reforçado. Perfeita para quem quer explorar caminhos fora da estrada com segurança e conforto.</p>
+        <p class="price">R$ 24.990</p>
+      </div>
+      <div class="promo-card" data-tag="Novo">
+        <h3>Street Fast 160</h3>
+        <p>Leve, ágil e econômica pra cidade. Ideal para quem busca agilidade no trânsito urbano sem abrir mão do estilo.</p>
+        <p class="price">R$ 14.490</p>
+      </div>
+      <div class="promo-card" data-tag="Últimas unid.">
+        <h3>Custom Rebel 750</h3>
+        <p>Estilo clássico com motor robusto. Uma moto que faz barulho e chama atenção por onde passa.</p>
+        <p class="price">R$ 39.900</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-ink">
+  <div class="container">
+    <div class="section-head">
+      <h2>Modelos em destaque</h2>
+      <a href="produtos.html" class="btn btn-outline">Ver todos</a>
+    </div>
+    <div class="grid-4 catalog-grid">
+      <a href="produto.html" class="product-card">
+        <div class="product-thumb">
+          <span class="stock-tag">Em estoque</span>
+          <img src="images/trail.jpg" alt="Trail 300 Adventure" class="product-image">
+        </div>
+        <div class="product-body">
+          <span class="cat">Trilha</span>
+          <h3>Trail 300 Adventure</h3>
+          <div class="product-footer"><span class="price">R$ 24.990</span></div>
+        </div>
+      </a>
+      <a href="produto.html" class="product-card">
+        <div class="product-thumb">
+          <span class="stock-tag">Em estoque</span>
+          <img src="images/street.jpg" alt="Street Fast 160" class="product-image">
+        </div>
+        <div class="product-body">
+          <span class="cat">Street</span>
+          <h3>Street Fast 160</h3>
+          <div class="product-footer"><span class="price">R$ 14.490</span></div>
+        </div>
+      </a>
+      <a href="produto.html" class="product-card">
+        <div class="product-thumb">
+          <span class="stock-tag">Últimas</span>
+          <img src="images/custom.jpg" alt="Custom Rebel 750" class="product-image">
+        </div>
+        <div class="product-body">
+          <span class="cat">Custom</span>
+          <h3>Custom Rebel 750</h3>
+          <div class="product-footer"><span class="price">R$ 39.900</span></div>
+        </div>
+      </a>
+      <a href="produto.html" class="product-card">
+        <div class="product-thumb">
+          <span class="stock-tag">Em estoque</span>
+          <img src="images/scooter.webp" alt="Urban Scoot 125" class="product-image">
+        </div>
+        <div class="product-body">
+          <span class="cat">Scooter</span>
+          <h3>Urban Scoot 125</h3>
+          <div class="product-footer"><span class="price">R$ 9.990</span></div>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section section-sand">
+  <div class="container grid-3">
+    <div class="promo-card" data-tag="Garantia">
+      <h3>3 anos de garantia</h3>
+      <p>Todas as nossas motos saem da fábrica com garantia completa. Você compra com segurança e tranquilidade.</p>
+    </div>
+    <div class="promo-card" data-tag="Entrega">
+      <h3>Entrega em todo o país</h3>
+      <p>Onde você estiver, a gente leva. Entrega rápida e segura para qualquer lugar do Brasil.</p>
+    </div>
+    <div class="promo-card" data-tag="Suporte">
+      <h3>Assistência 24h</h3>
+      <p>Algum problema? Estamos aqui pra ajudar. Suporte técnico disponível o tempo todo pra você.</p>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a href="index.html" class="logo">FORJA <span>MOTO</span></a>
+        <p style="margin-top:1rem; color:var(--steel); font-size:.9rem;">Somos apaixonados por motos e queremos compartilhar essa paixão com você. Qualidade, desempenho e estilo em cada modelo.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="produtos.html">Catálogo</a></li>
+          <li><a href="busca.html">Busca</a></li>
+          <li><a href="quem-somos.html">Quem somos</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Minha conta</h4>
+        <ul>
+          <li><a href="cadastro.html">Criar conta</a></li>
+          <li><a href="pedidos.html">Meus pedidos</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contato</h4>
+        <ul>
+          <li>contato@forjamoto.com.br</li>
+          <li>(31) 4002-8922</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Forja Moto. Todos os direitos reservados.</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" aria-label="Voltar ao topo" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+</body>
+</html>
